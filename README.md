@@ -12,6 +12,6 @@ P2 license in Entra ID.<br />
 <h2>Assigned Licenses</h2>
 <p>
 
-Assigned users P2 license and also removed licensed when removing Liz Sanchez from the company during lab.
+Assigned Microsoft Entra ID P2 licenses to lab users and removed the assigned license from Liz Sanchez during a simulated employee offboarding process, demonstrating license provisioning and deprovisioning.
 
 <img width="1917" height="1031" alt="P2 Licensing " src="https://github.com/user-attachments/assets/469196ad-afef-4922-84e3-86e78ec0e108" />
